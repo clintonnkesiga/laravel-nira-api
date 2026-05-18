@@ -1,0 +1,38 @@
+{
+    "name": "smsone/laravel-nira-api",
+    "description": "An elegant way to access the NIRA api for the Laravel framework",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "SMSONE\\LaravelNiraApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SMSONE\\LaravelNiraApi\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "authors": [
+        {
+            "name": "Clinton Nkesiga",
+            "email": "techninjaug@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4|^8.0",
+        "ext-soap": "*"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^6.23"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SMSONE\\LaravelNiraApi\\ServiceProvider"
+            ]
+        }
+    }
+}
