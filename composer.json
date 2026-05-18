@@ -5,12 +5,12 @@
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "clintonnkesiga\\LaravelNiraApi\\": "src/"
+            "Clintonnkesiga\\LaravelNiraApi\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "clintonnkesiga\\LaravelNiraApi\\Tests\\": "tests/"
+            "Clintonnkesiga\\LaravelNiraApi\\Tests\\": "tests/"
         }
     },
     "minimum-stability": "dev",
@@ -31,7 +31,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "clintonnkesiga\\LaravelNiraApi\\ServiceProvider"
+                "Clintonnkesiga\\LaravelNiraApi\\ServiceProvider"
             ]
         }
     }

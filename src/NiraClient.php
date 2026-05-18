@@ -1,6 +1,6 @@
 <?php
 
-namespace clintonnkesiga\LaravelNiraApi;
+namespace Clintonnkesiga\LaravelNiraApi;
 
 use DateTime;
 use DateTimeZone;
