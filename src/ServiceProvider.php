@@ -1,6 +1,6 @@
 <?php
 
-namespace SMSONE\LaravelNiraApi;
+namespace clintonnkesiga\LaravelNiraApi;
 
 class ServiceProvider extends \Illuminate\Support\ServiceProvider
 {

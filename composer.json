@@ -1,16 +1,16 @@
 {
-    "name": "smsone/laravel-nira-api",
+    "name": "clintonnkesiga/laravel-nira-api",
     "description": "An elegant way to access the NIRA api for the Laravel framework",
     "type": "library",
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "SMSONE\\LaravelNiraApi\\": "src/"
+            "clintonnkesiga\\LaravelNiraApi\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "SMSONE\\LaravelNiraApi\\Tests\\": "tests/"
+            "clintonnkesiga\\LaravelNiraApi\\Tests\\": "tests/"
         }
     },
     "minimum-stability": "dev",
@@ -31,7 +31,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "SMSONE\\LaravelNiraApi\\ServiceProvider"
+                "clintonnkesiga\\LaravelNiraApi\\ServiceProvider"
             ]
         }
     }
